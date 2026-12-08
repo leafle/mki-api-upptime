@@ -1,7 +1,7 @@
 url: https://developer.cisco.com/meraki/api-v1/
-status: down
-code: 404
-responseTime: 868
-lastUpdated: 2026-12-08T08:01:08.780Z
+status: up
+code: 200
+responseTime: 1411
+lastUpdated: 2026-12-08T20:40:23.317Z
 startTime: 2021-01-08T18:51:15.000Z
 generator: Upptime <https://github.com/upptime/upptime>
